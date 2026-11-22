@@ -31,6 +31,7 @@ agent skills and prompts collected from x, one file per entry.
 | [joe-bell/skills (apple-web-app)](skills/design/joe-bell-skills.md) | [@joebell_](https://x.com/joebell_) | @joebell_'s public skills repo, led by apple-web-app for building web apps that feel native in iOS, iPadOS and macOS Safari, plus letterboxd-diary and elron. |
 | [lieflat-charts](skills/design/lieflat-charts.md) | [@lieflat_3](https://x.com/lieflat_3) | An open-source data-visualization and report skill that makes polished, interactive HTML charts (60+ chart types, mono plus three color themes) for Claude Code, Codex and other agents. Post by @lieflat_3 is in Chinese. |
 | [prefer-container-queries](skills/design/prefer-container-queries.md) | [@flornkm](https://x.com/flornkm) | Steers agents to Tailwind container queries over viewport breakpoints so components adapt to their container's width wherever they're placed. @flornkm's first published skill. |
+| [tufte-vdqi](skills/design/tufte-vdqi.md) | [@nurijanian](https://x.com/nurijanian) | @nurijanian's plugin of two skills, tufte-critique and tufte-chart, that score agent charts against Edward Tufte's VDQI rules and rebuild them as lean SVGs: drop extra gridlines, legends and 3d bars, use range-frame axes and direct labels. |
 
 ### meta
 
