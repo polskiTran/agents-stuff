@@ -36,20 +36,22 @@ A document that answers two of these questions is two documents. Write the one t
 
 ### 2. Frame it
 
-Write four lines:
+When a `study-plan.md` (from the `study-design` skill) already holds the frame and the glossary, take them from there. Otherwise write four lines:
 
 - **Decision or question.** The choice someone will make, or the question that has an answer, in the reader's words. Leave method names out.
 - **Reader.** Who they are, what they believe now, and what they will do with the document.
 - **Default view.** The common belief, the naive method, or the current practice that this document tests.
 - **Scope.** What the document covers, what it leaves out, and how firm an answer it aims for.
 
+Then write the glossary: one term for each measure, group and population, as [copy.md](copy.md) describes. Every later step uses those terms.
+
 If the user is available, show them the frame before going on. A wrong frame is the most expensive mistake to fix later.
 
-**Done when** the decision line names a choice or an answerable question, the default view is something the reader would agree with today, and the scope line names at least one thing left out.
+**Done when** the decision line names a choice or an answerable question, the default view is something the reader would agree with today, the scope line names at least one thing left out, and the glossary has a term for every measure.
 
 ### 3. Fill in the methods block
 
-The methods block is a compact block that a reader can check without reading the narrative. Fill it before any finding is written. When the analysis kept an `analysis-log.md` (from the `data-analysis` skill), fill the block from its sources, row ledger and decisions, and take the count of looks for step 5 from its looks table.
+The methods block is a compact block that a reader can check without reading the narrative. Fill it before any finding is written. When the analysis kept an `analysis-log.md` (from the `data-analysis` skill), fill the block from its sources, row ledger and decisions, and take the count of looks for step 5 from its looks table. When there is a `study-plan.md`, the measures and the analysis come from it, and each deviation is reported beside the field it changed.
 
 - **Data.** The source, the population or sampling frame, and how units got into the data.
 - **Size and dates.** The n, per group where there are groups, and the collection or test window.
@@ -78,7 +80,7 @@ Write these before drafting any finding, so that an attractive result cannot sof
 
 - **Confidence label.** One sentence on how settled the answer is, with the reason. "Preliminary: two weeks of data from one market."
 - **Caveats.** The conditions a reader needs before they see a number, because the conditions change how the number reads.
-- **The looks.** Count the metrics, segments and model specifications that were examined. Say which were fixed before the results were seen. Every finding will be marked planned or exploratory from this list.
+- **The looks.** Count the metrics, segments and model specifications that were examined. Say which were fixed before the results were seen: with a `study-plan.md`, those are the ones in the frozen plan. Every finding will be marked planned or exploratory from this list.
 - **Limitations.** What the data cannot show, who is missing from it, and what was not tested.
 - **What would change the conclusion.** The observation that would reverse the answer.
 
@@ -109,10 +111,10 @@ Write these before drafting any finding, so that an attractive result cannot sof
 1. Assemble the parts in the page order from [document-types.md](document-types.md).
 2. Check the draft against every move in [moves.md](moves.md). For each move write "pass", or "fail" with the place in the draft. Fix each fail, or record why it stays.
 3. Trace every number in the draft back to its source. A number in the summary must equal the same number in the body and in the figure.
-4. Apply the general writing and prose-cleanup skills you have, such as `technical-writing` and `unslop`.
-5. Hand over the draft with the open `[NEEDS]` items and any move that still fails.
+4. Run the copy pass in [copy.md](copy.md), with a fresh reader.
+5. Hand over the draft with the open `[NEEDS]` items, any move that still fails, and any copy edit left unapplied with its reason.
 
-**Done when** every move has a recorded result and every number has a source.
+**Done when** every move has a recorded result, every number has a source, and the copy pass is done by its own criterion.
 
 ## Seeing a move done well
 

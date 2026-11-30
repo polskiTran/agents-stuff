@@ -35,7 +35,7 @@ Quantity, definitions, grain, population, window, denominators. Expected range. 
 | step | rows in | rows out | reason |
 
 ## Looks
-| comparison | planned or exploratory | result | kept? |
+| time | comparison | planned or exploratory | result | kept? |
 
 ## Decisions
 | decision | alternative | why | answer if reversed |
@@ -46,6 +46,8 @@ Write **observations, not explanations**: "order 1182 ships before it was placed
 ## Steps
 
 ### 1. Pin the question
+
+When the question is causal, or needs an experiment or a survey, design it with the `study-design` skill first. When a frozen `study-plan.md` exists, copy this step's fields from it, take the planned comparisons from it, and keep its holdout out of every query. Otherwise write them here:
 
 - Write the question as a quantity you can compute. "Share of Q3 orders refunded within 30 days" can be computed. "How are refunds doing" cannot.
 - Turn every vague word in the question into a definition. "Older aircraft" needs an age and a cut point. "Active user" needs an event and a window. These definitions are where an analysis can drift toward the answer it likes, so fix them now, before you compute any outcome.
@@ -91,7 +93,7 @@ Every analysis gets at least these:
 
 Then add the checks your observations call for. [traps.md](traps.md) lists common traps, each with the check that catches it. Read it once per analysis, and read a trap's entry again whenever an observation resembles it.
 
-For each check, log three numbers: the failing rows, their share of rows, and their share of the measure. A problem in 0.1% of rows can carry 30% of the revenue. For a measure that can be negative, use the share of its absolute value. When the failing rows have no value for the measure, write "none" and compare those rows with the rest on a related outcome instead.
+For each check, log three numbers: the failing rows, their share of rows, and their share of the measure. A problem in 0.1% of rows can carry 30% of the revenue. For a measure that can be negative, use the share of its absolute value. For a yes-or-no outcome, use the failing rows' share of the outcome events, such as their share of all late flights. When the failing rows have no value for the measure, write "none" and compare those rows with the rest on a related outcome instead.
 
 Count failing rows on the raw data. The row ledger in step 5 counts removals in order, so a row already removed by an earlier step is not counted again. When the two counts differ, say why in the ledger.
 
