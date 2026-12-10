@@ -1,0 +1,90 @@
+{
+ "script": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/agent_charts/no_skill/out/t08.py",
+ "figures": [
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 200,
+   "findings": [
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.1 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 7.5,
+      "fig_width_in": 8.0,
+      "doc_pt": 6.1,
+      "slide_pt": 9.4,
+      "all_sizes_pt": [
+       7.5,
+       8.0,
+       8.5,
+       9.0,
+       14.5
+      ]
+     }
+    },
+    {
+     "check": "text_contrast",
+     "severity": "warn",
+     "message": "4 text items below 4.5:1 contrast",
+     "evidence": {
+      "items": [
+       {
+        "text": "25",
+        "color": "#ffffff",
+        "background": "#cc5824",
+        "ratio": 4.21
+       },
+       {
+        "text": "7",
+        "color": "#ffffff",
+        "background": "#cc5824",
+        "ratio": 4.21
+       },
+       {
+        "text": "8",
+        "color": "#ffffff",
+        "background": "#cc5824",
+        "ratio": 4.21
+       },
+       {
+        "text": "Percentages may not sum to 100",
+        "color": "#7d8086",
+        "background": "#ffffff",
+        "ratio": 3.96
+       }
+      ]
+     }
+    },
+    {
+     "check": "bar_order",
+     "severity": "warn",
+     "message": "bars are not sorted by value (fine only if the categories have a natural order)",
+     "evidence": {
+      "n_bars": 6
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       "",
+       ""
+      ],
+      "ylabels": [
+       "",
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/agent_charts/no_skill/out/t08.png"
+  }
+ ]
+}

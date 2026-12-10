@@ -1,0 +1,82 @@
+{
+ "a/chart-01.png": {
+  "arm": "no_skill",
+  "task": "t01"
+ },
+ "a/chart-02.png": {
+  "arm": "dataviz_skill",
+  "task": "t07"
+ },
+ "a/chart-03.png": {
+  "arm": "no_skill",
+  "task": "t09"
+ },
+ "a/chart-04.png": {
+  "arm": "no_skill",
+  "task": "t03"
+ },
+ "a/chart-05.png": {
+  "arm": "dataviz_skill",
+  "task": "t08"
+ },
+ "a/chart-06.png": {
+  "arm": "dataviz_skill",
+  "task": "t04"
+ },
+ "a/chart-07.png": {
+  "arm": "no_skill",
+  "task": "t05"
+ },
+ "a/chart-08.png": {
+  "arm": "dataviz_skill",
+  "task": "t02"
+ },
+ "a/chart-09.png": {
+  "arm": "dataviz_skill",
+  "task": "t10"
+ },
+ "a/chart-10.png": {
+  "arm": "no_skill",
+  "task": "t06"
+ },
+ "b/chart-01.png": {
+  "arm": "dataviz_skill",
+  "task": "t03"
+ },
+ "b/chart-02.png": {
+  "arm": "no_skill",
+  "task": "t08"
+ },
+ "b/chart-03.png": {
+  "arm": "no_skill",
+  "task": "t04"
+ },
+ "b/chart-04.png": {
+  "arm": "no_skill",
+  "task": "t02"
+ },
+ "b/chart-05.png": {
+  "arm": "dataviz_skill",
+  "task": "t05"
+ },
+ "b/chart-06.png": {
+  "arm": "dataviz_skill",
+  "task": "t09"
+ },
+ "b/chart-07.png": {
+  "arm": "dataviz_skill",
+  "task": "t01"
+ },
+ "b/chart-08.png": {
+  "arm": "dataviz_skill",
+  "task": "t06"
+ },
+ "b/chart-09.png": {
+  "arm": "no_skill",
+  "task": "t07"
+ },
+ "b/chart-10.png": {
+  "arm": "no_skill",
+  "task": "t10"
+ }
+}

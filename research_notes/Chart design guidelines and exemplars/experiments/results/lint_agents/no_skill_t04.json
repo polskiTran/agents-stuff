@@ -1,0 +1,109 @@
+{
+ "script": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/agent_charts/no_skill/out/t04.py",
+ "figures": [
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 200,
+   "findings": [
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 5.7 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 7.0,
+      "fig_width_in": 8.0,
+      "doc_pt": 5.7,
+      "slide_pt": 8.8,
+      "all_sizes_pt": [
+       7.0,
+       7.5,
+       8.0,
+       8.5,
+       9.0,
+       9.5,
+       10.0,
+       14.5
+      ]
+     }
+    },
+    {
+     "check": "text_contrast",
+     "severity": "warn",
+     "message": "8 text items below 4.5:1 contrast",
+     "evidence": {
+      "items": [
+       {
+        "text": "\u22125% to +8%, not significant",
+        "color": "#7d8086",
+        "background": "#ffffff",
+        "ratio": 3.96
+       },
+       {
+        "text": "+11% to +25%",
+        "color": "#7d8086",
+        "background": "#ffffff",
+        "ratio": 3.96
+       },
+       {
+        "text": "+7% to +20%",
+        "color": "#7d8086",
+        "background": "#ffffff",
+        "ratio": 3.96
+       },
+       {
+        "text": "\u22125% to +17%, not significant",
+        "color": "#7d8086",
+        "background": "#ffffff",
+        "ratio": 3.96
+       },
+       {
+        "text": "\u221213% to +7%, not significant",
+        "color": "#7d8086",
+        "background": "#ffffff",
+        "ratio": 3.96
+       },
+       {
+        "text": "+22% to +49%",
+        "color": "#7d8086",
+        "background": "#ffffff",
+        "ratio": 3.96
+       },
+       {
+        "text": "PRIMARY METRIC  \u00b7  Control: 4.",
+        "color": "#7d8086",
+        "background": "#ffffff",
+        "ratio": 3.96
+       },
+       {
+        "text": "GUARDRAIL  \u00b7  Control: 1.45% o",
+        "color": "#7d8086",
+        "background": "#ffffff",
+        "ratio": 3.96
+       }
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       "Change vs control",
+       "Change vs control"
+      ],
+      "ylabels": [
+       "",
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/agent_charts/no_skill/out/t04.png"
+  }
+ ]
+}

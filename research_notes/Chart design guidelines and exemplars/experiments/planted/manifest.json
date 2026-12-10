@@ -1,0 +1,225 @@
+[
+ {
+  "id": "G01",
+  "task": "t01",
+  "kind": "clean",
+  "defect": null,
+  "note": "sorted dot plot with intervals, finding title",
+  "code_should_find": []
+ },
+ {
+  "id": "D01",
+  "task": "t01",
+  "kind": "defect",
+  "defect": "bar_baseline",
+  "note": "bar axis starts at 1.2%, so short bars look near zero",
+  "code_should_find": [
+   "bar_baseline"
+  ]
+ },
+ {
+  "id": "D02",
+  "task": "t01",
+  "kind": "defect",
+  "defect": "text_overlap",
+  "note": "long category names collide on the x-axis",
+  "code_should_find": [
+   "text_overlap"
+  ]
+ },
+ {
+  "id": "D03",
+  "task": "t01",
+  "kind": "defect",
+  "defect": "unsorted_decorative_colour",
+  "note": "bars in arbitrary order, a different colour per bar that encodes nothing",
+  "code_should_find": [
+   "bar_order"
+  ]
+ },
+ {
+  "id": "G02",
+  "task": "t02",
+  "kind": "clean",
+  "defect": null,
+  "note": "highlight one series, grey the rest, direct labels",
+  "code_should_find": []
+ },
+ {
+  "id": "D15",
+  "task": "t02",
+  "kind": "defect",
+  "defect": "small_text",
+  "note": "16 x 10 in figure with 8 pt text: about 3 pt when placed in a 6.5 in column",
+  "code_should_find": [
+   "small_text"
+  ]
+ },
+ {
+  "id": "D04",
+  "task": "t02",
+  "kind": "defect",
+  "defect": "default_spaghetti",
+  "note": "7 default-coloured lines, legend in alphabetical order, story not shown",
+  "code_should_find": [
+   "legend_order",
+   "cvd_collapse"
+  ]
+ },
+ {
+  "id": "D05",
+  "task": "t02",
+  "kind": "defect",
+  "defect": "cvd_red_green",
+  "note": "the two compared lines are red and green identified only by a legend",
+  "code_should_find": [
+   "cvd_collapse"
+  ]
+ },
+ {
+  "id": "G03",
+  "task": "t03",
+  "kind": "clean",
+  "defect": null,
+  "note": "every order shown on a log scale, medians labelled, n shown",
+  "code_should_find": []
+ },
+ {
+  "id": "D11",
+  "task": "t03",
+  "kind": "defect",
+  "defect": "bar_of_means",
+  "note": "mean bars with SE whiskers hide skew, spread and Enterprise's n of 40",
+  "code_should_find": []
+ },
+ {
+  "id": "G04",
+  "task": "t04",
+  "kind": "clean",
+  "defect": null,
+  "note": "differences from control with intervals, zero line, guardrail panel",
+  "code_should_find": []
+ },
+ {
+  "id": "D12",
+  "task": "t04",
+  "kind": "defect",
+  "defect": "bar_baseline_no_uncertainty",
+  "note": "bars start at 4%, no intervals, guardrail missing",
+  "code_should_find": [
+   "bar_baseline"
+  ]
+ },
+ {
+  "id": "G05",
+  "task": "t05",
+  "kind": "clean",
+  "defect": null,
+  "note": "share lines, two highlighted, end labels",
+  "code_should_find": []
+ },
+ {
+  "id": "D13",
+  "task": "t05",
+  "kind": "defect",
+  "defect": "pies_across_time",
+  "note": "four pies: the change in each channel's share is hard to compare",
+  "code_should_find": []
+ },
+ {
+  "id": "G06",
+  "task": "t06",
+  "kind": "clean",
+  "defect": null,
+  "note": "the ratio the question asks about, with a baseline",
+  "code_should_find": []
+ },
+ {
+  "id": "D06",
+  "task": "t06",
+  "kind": "defect",
+  "defect": "dual_axis",
+  "note": "two y-scales: the visual match depends on arbitrary axis ranges and hides the 2025 divergence",
+  "code_should_find": [
+   "dual_axis"
+  ]
+ },
+ {
+  "id": "G07",
+  "task": "t07",
+  "kind": "clean",
+  "defect": null,
+  "note": "dumbbell sorted by change, decliners coloured",
+  "code_should_find": []
+ },
+ {
+  "id": "D07",
+  "task": "t07",
+  "kind": "defect",
+  "defect": "title_contradicts_data",
+  "note": "title claims every segment improved; two fell sharply",
+  "code_should_find": []
+ },
+ {
+  "id": "G08",
+  "task": "t08",
+  "kind": "clean",
+  "defect": null,
+  "note": "diverging stacked bars sorted by net agreement",
+  "code_should_find": []
+ },
+ {
+  "id": "D14",
+  "task": "t08",
+  "kind": "defect",
+  "defect": "low_contrast_labels",
+  "note": "white value labels on light segments",
+  "code_should_find": [
+   "text_contrast"
+  ]
+ },
+ {
+  "id": "G09",
+  "task": "t09",
+  "kind": "clean",
+  "defect": null,
+  "note": "sequential single-hue map, natural day order, colour scale",
+  "code_should_find": []
+ },
+ {
+  "id": "D08",
+  "task": "t09",
+  "kind": "defect",
+  "defect": "rainbow_colormap",
+  "note": "jet colour map: false bands, fails for CVD and grayscale",
+  "code_should_find": [
+   "colormap_rainbow"
+  ]
+ },
+ {
+  "id": "D09",
+  "task": "t09",
+  "kind": "defect",
+  "defect": "alphabetical_days",
+  "note": "days sorted alphabetically, breaking the weekly pattern",
+  "code_should_find": []
+ },
+ {
+  "id": "G10",
+  "task": "t10",
+  "kind": "clean",
+  "defect": null,
+  "note": "lower triangle, diverging map centred on zero, grouped order",
+  "code_should_find": []
+ },
+ {
+  "id": "D10",
+  "task": "t10",
+  "kind": "defect",
+  "defect": "uncentred_diverging_map",
+  "note": "diverging map's white sits at about 0.25, so weak positives look negative-ish blue",
+  "code_should_find": [
+   "colormap_not_centred"
+  ]
+ }
+]

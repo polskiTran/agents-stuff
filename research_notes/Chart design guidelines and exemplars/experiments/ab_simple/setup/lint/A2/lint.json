@@ -1,0 +1,47 @@
+{
+ "script": "/private/tmp/claude-501/s/777487003998/scratchpad/ab_setup/lint/A2/chart.py",
+ "figures": [
+  {
+   "size_px": [
+    1950,
+    1110
+   ],
+   "dpi": 300,
+   "findings": [
+    {
+     "check": "small_text",
+     "severity": "info",
+     "message": "text sizes",
+     "evidence": {
+      "smallest_pt": 7.0,
+      "fig_width_in": 6.5,
+      "doc_pt": 7.0,
+      "slide_pt": 10.8,
+      "all_sizes_pt": [
+       7.0,
+       7.5,
+       8.5,
+       9.0,
+       12.0
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/private/tmp/claude-501/s/777487003998/scratchpad/ab_setup/lint/A2/chart.png"
+  }
+ ]
+}

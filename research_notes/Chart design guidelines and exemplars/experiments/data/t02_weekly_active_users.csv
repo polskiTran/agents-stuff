@@ -1,0 +1,729 @@
+week,region,weekly_active_users
+2024-01-01,North America,403707
+2024-01-08,North America,400929
+2024-01-15,North America,414862
+2024-01-22,North America,411534
+2024-01-29,North America,417180
+2024-02-05,North America,409085
+2024-02-12,North America,427919
+2024-02-19,North America,418389
+2024-02-26,North America,414104
+2024-03-04,North America,423803
+2024-03-11,North America,437835
+2024-03-18,North America,424183
+2024-03-25,North America,432086
+2024-04-01,North America,435052
+2024-04-08,North America,443791
+2024-04-15,North America,437600
+2024-04-22,North America,423826
+2024-04-29,North America,422742
+2024-05-06,North America,431246
+2024-05-13,North America,422787
+2024-05-20,North America,418690
+2024-05-27,North America,408811
+2024-06-03,North America,425795
+2024-06-10,North America,415234
+2024-06-17,North America,408748
+2024-06-24,North America,417946
+2024-07-01,North America,407250
+2024-07-08,North America,420026
+2024-07-15,North America,404283
+2024-07-22,North America,412204
+2024-07-29,North America,402364
+2024-08-05,North America,390344
+2024-08-12,North America,398118
+2024-08-19,North America,392609
+2024-08-26,North America,397575
+2024-09-02,North America,390120
+2024-09-09,North America,394703
+2024-09-16,North America,392154
+2024-09-23,North America,393688
+2024-09-30,North America,380341
+2024-10-07,North America,397039
+2024-10-14,North America,399157
+2024-10-21,North America,392133
+2024-10-28,North America,398743
+2024-11-04,North America,396045
+2024-11-11,North America,422339
+2024-11-18,North America,399115
+2024-11-25,North America,399629
+2024-12-02,North America,404655
+2024-12-09,North America,403834
+2024-12-16,North America,379224
+2024-12-23,North America,387846
+2024-12-30,North America,414083
+2025-01-06,North America,407316
+2025-01-13,North America,411837
+2025-01-20,North America,410916
+2025-01-27,North America,418943
+2025-02-03,North America,410565
+2025-02-10,North America,433737
+2025-02-17,North America,425423
+2025-02-24,North America,420826
+2025-03-03,North America,410133
+2025-03-10,North America,421790
+2025-03-17,North America,431071
+2025-03-24,North America,427793
+2025-03-31,North America,424085
+2025-04-07,North America,423705
+2025-04-14,North America,417089
+2025-04-21,North America,422824
+2025-04-28,North America,414488
+2025-05-05,North America,422070
+2025-05-12,North America,422492
+2025-05-19,North America,431077
+2025-05-26,North America,429443
+2025-06-02,North America,414695
+2025-06-09,North America,418146
+2025-06-16,North America,405014
+2025-06-23,North America,408592
+2025-06-30,North America,412572
+2025-07-07,North America,404742
+2025-07-14,North America,409066
+2025-07-21,North America,402307
+2025-07-28,North America,402781
+2025-08-04,North America,403140
+2025-08-11,North America,399746
+2025-08-18,North America,393734
+2025-08-25,North America,393989
+2025-09-01,North America,400152
+2025-09-08,North America,403085
+2025-09-15,North America,398149
+2025-09-22,North America,389172
+2025-09-29,North America,391809
+2025-10-06,North America,398125
+2025-10-13,North America,394733
+2025-10-20,North America,388131
+2025-10-27,North America,387162
+2025-11-03,North America,393927
+2025-11-10,North America,395393
+2025-11-17,North America,402494
+2025-11-24,North America,400570
+2025-12-01,North America,409014
+2025-12-08,North America,405733
+2025-12-15,North America,376450
+2025-12-22,North America,385772
+2024-01-01,Western Europe,300500
+2024-01-08,Western Europe,300950
+2024-01-15,Western Europe,306757
+2024-01-22,Western Europe,307240
+2024-01-29,Western Europe,313295
+2024-02-05,Western Europe,308753
+2024-02-12,Western Europe,318115
+2024-02-19,Western Europe,316643
+2024-02-26,Western Europe,313166
+2024-03-04,Western Europe,310766
+2024-03-11,Western Europe,314764
+2024-03-18,Western Europe,320931
+2024-03-25,Western Europe,327145
+2024-04-01,Western Europe,315314
+2024-04-08,Western Europe,310981
+2024-04-15,Western Europe,317223
+2024-04-22,Western Europe,322479
+2024-04-29,Western Europe,322902
+2024-05-06,Western Europe,314989
+2024-05-13,Western Europe,320015
+2024-05-20,Western Europe,316123
+2024-05-27,Western Europe,327460
+2024-06-03,Western Europe,319305
+2024-06-10,Western Europe,321068
+2024-06-17,Western Europe,318518
+2024-06-24,Western Europe,310046
+2024-07-01,Western Europe,317219
+2024-07-08,Western Europe,312762
+2024-07-15,Western Europe,313619
+2024-07-22,Western Europe,308989
+2024-07-29,Western Europe,315041
+2024-08-05,Western Europe,310572
+2024-08-12,Western Europe,309308
+2024-08-19,Western Europe,315330
+2024-08-26,Western Europe,313825
+2024-09-02,Western Europe,308481
+2024-09-09,Western Europe,314850
+2024-09-16,Western Europe,300720
+2024-09-23,Western Europe,301978
+2024-09-30,Western Europe,307938
+2024-10-07,Western Europe,312530
+2024-10-14,Western Europe,312438
+2024-10-21,Western Europe,309562
+2024-10-28,Western Europe,312532
+2024-11-04,Western Europe,313242
+2024-11-11,Western Europe,317426
+2024-11-18,Western Europe,312393
+2024-11-25,Western Europe,317327
+2024-12-02,Western Europe,322659
+2024-12-09,Western Europe,324248
+2024-12-16,Western Europe,305381
+2024-12-23,Western Europe,306820
+2024-12-30,Western Europe,328204
+2025-01-06,Western Europe,337606
+2025-01-13,Western Europe,326787
+2025-01-20,Western Europe,341118
+2025-01-27,Western Europe,336757
+2025-02-03,Western Europe,345550
+2025-02-10,Western Europe,346644
+2025-02-17,Western Europe,342445
+2025-02-24,Western Europe,343840
+2025-03-03,Western Europe,345482
+2025-03-10,Western Europe,345854
+2025-03-17,Western Europe,349031
+2025-03-24,Western Europe,354644
+2025-03-31,Western Europe,355883
+2025-04-07,Western Europe,348322
+2025-04-14,Western Europe,357132
+2025-04-21,Western Europe,354218
+2025-04-28,Western Europe,354446
+2025-05-05,Western Europe,352515
+2025-05-12,Western Europe,347213
+2025-05-19,Western Europe,347024
+2025-05-26,Western Europe,348283
+2025-06-02,Western Europe,351726
+2025-06-09,Western Europe,348898
+2025-06-16,Western Europe,339962
+2025-06-23,Western Europe,341591
+2025-06-30,Western Europe,350044
+2025-07-07,Western Europe,343787
+2025-07-14,Western Europe,334884
+2025-07-21,Western Europe,344788
+2025-07-28,Western Europe,344937
+2025-08-04,Western Europe,342214
+2025-08-11,Western Europe,342409
+2025-08-18,Western Europe,336466
+2025-08-25,Western Europe,340267
+2025-09-01,Western Europe,334738
+2025-09-08,Western Europe,332552
+2025-09-15,Western Europe,337589
+2025-09-22,Western Europe,338432
+2025-09-29,Western Europe,349858
+2025-10-06,Western Europe,341936
+2025-10-13,Western Europe,348438
+2025-10-20,Western Europe,334892
+2025-10-27,Western Europe,347589
+2025-11-03,Western Europe,354707
+2025-11-10,Western Europe,348699
+2025-11-17,Western Europe,348696
+2025-11-24,Western Europe,360230
+2025-12-01,Western Europe,354982
+2025-12-08,Western Europe,353046
+2025-12-15,Western Europe,336975
+2025-12-22,Western Europe,340491
+2024-01-01,Eastern Europe,90443
+2024-01-08,Eastern Europe,92300
+2024-01-15,Eastern Europe,89661
+2024-01-22,Eastern Europe,92919
+2024-01-29,Eastern Europe,89242
+2024-02-05,Eastern Europe,94262
+2024-02-12,Eastern Europe,93795
+2024-02-19,Eastern Europe,92129
+2024-02-26,Eastern Europe,95170
+2024-03-04,Eastern Europe,96090
+2024-03-11,Eastern Europe,93701
+2024-03-18,Eastern Europe,96045
+2024-03-25,Eastern Europe,93576
+2024-04-01,Eastern Europe,97122
+2024-04-08,Eastern Europe,93870
+2024-04-15,Eastern Europe,95979
+2024-04-22,Eastern Europe,98656
+2024-04-29,Eastern Europe,95106
+2024-05-06,Eastern Europe,94114
+2024-05-13,Eastern Europe,96955
+2024-05-20,Eastern Europe,96716
+2024-05-27,Eastern Europe,93671
+2024-06-03,Eastern Europe,95951
+2024-06-10,Eastern Europe,94805
+2024-06-17,Eastern Europe,97388
+2024-06-24,Eastern Europe,97286
+2024-07-01,Eastern Europe,98605
+2024-07-08,Eastern Europe,95928
+2024-07-15,Eastern Europe,94948
+2024-07-22,Eastern Europe,94002
+2024-07-29,Eastern Europe,94591
+2024-08-05,Eastern Europe,93899
+2024-08-12,Eastern Europe,96352
+2024-08-19,Eastern Europe,93753
+2024-08-26,Eastern Europe,93602
+2024-09-02,Eastern Europe,91703
+2024-09-09,Eastern Europe,95818
+2024-09-16,Eastern Europe,93070
+2024-09-23,Eastern Europe,92770
+2024-09-30,Eastern Europe,94848
+2024-10-07,Eastern Europe,92626
+2024-10-14,Eastern Europe,96277
+2024-10-21,Eastern Europe,95581
+2024-10-28,Eastern Europe,95446
+2024-11-04,Eastern Europe,95713
+2024-11-11,Eastern Europe,95496
+2024-11-18,Eastern Europe,94928
+2024-11-25,Eastern Europe,96680
+2024-12-02,Eastern Europe,94569
+2024-12-09,Eastern Europe,97809
+2024-12-16,Eastern Europe,94468
+2024-12-23,Eastern Europe,93507
+2024-12-30,Eastern Europe,100072
+2025-01-06,Eastern Europe,98166
+2025-01-13,Eastern Europe,102457
+2025-01-20,Eastern Europe,102102
+2025-01-27,Eastern Europe,103429
+2025-02-03,Eastern Europe,105241
+2025-02-10,Eastern Europe,103679
+2025-02-17,Eastern Europe,104805
+2025-02-24,Eastern Europe,107092
+2025-03-03,Eastern Europe,109164
+2025-03-10,Eastern Europe,107028
+2025-03-17,Eastern Europe,111482
+2025-03-24,Eastern Europe,109119
+2025-03-31,Eastern Europe,106153
+2025-04-07,Eastern Europe,109519
+2025-04-14,Eastern Europe,105430
+2025-04-21,Eastern Europe,107025
+2025-04-28,Eastern Europe,108238
+2025-05-05,Eastern Europe,106786
+2025-05-12,Eastern Europe,107275
+2025-05-19,Eastern Europe,110109
+2025-05-26,Eastern Europe,108023
+2025-06-02,Eastern Europe,107777
+2025-06-09,Eastern Europe,107340
+2025-06-16,Eastern Europe,110066
+2025-06-23,Eastern Europe,105145
+2025-06-30,Eastern Europe,105051
+2025-07-07,Eastern Europe,108841
+2025-07-14,Eastern Europe,106286
+2025-07-21,Eastern Europe,103554
+2025-07-28,Eastern Europe,104015
+2025-08-04,Eastern Europe,103322
+2025-08-11,Eastern Europe,104184
+2025-08-18,Eastern Europe,104999
+2025-08-25,Eastern Europe,104199
+2025-09-01,Eastern Europe,104882
+2025-09-08,Eastern Europe,105495
+2025-09-15,Eastern Europe,100660
+2025-09-22,Eastern Europe,104881
+2025-09-29,Eastern Europe,106098
+2025-10-06,Eastern Europe,104878
+2025-10-13,Eastern Europe,107628
+2025-10-20,Eastern Europe,110219
+2025-10-27,Eastern Europe,105576
+2025-11-03,Eastern Europe,106097
+2025-11-10,Eastern Europe,106637
+2025-11-17,Eastern Europe,109933
+2025-11-24,Eastern Europe,107785
+2025-12-01,Eastern Europe,108175
+2025-12-08,Eastern Europe,112287
+2025-12-15,Eastern Europe,103149
+2025-12-22,Eastern Europe,105253
+2024-01-01,Latin America,122188
+2024-01-08,Latin America,119958
+2024-01-15,Latin America,119352
+2024-01-22,Latin America,123076
+2024-01-29,Latin America,125825
+2024-02-05,Latin America,123432
+2024-02-12,Latin America,125635
+2024-02-19,Latin America,123946
+2024-02-26,Latin America,125273
+2024-03-04,Latin America,123789
+2024-03-11,Latin America,127447
+2024-03-18,Latin America,126794
+2024-03-25,Latin America,131787
+2024-04-01,Latin America,131061
+2024-04-08,Latin America,130772
+2024-04-15,Latin America,131747
+2024-04-22,Latin America,128583
+2024-04-29,Latin America,132718
+2024-05-06,Latin America,132481
+2024-05-13,Latin America,127273
+2024-05-20,Latin America,127680
+2024-05-27,Latin America,131535
+2024-06-03,Latin America,130624
+2024-06-10,Latin America,130134
+2024-06-17,Latin America,129648
+2024-06-24,Latin America,129478
+2024-07-01,Latin America,131075
+2024-07-08,Latin America,128374
+2024-07-15,Latin America,131123
+2024-07-22,Latin America,130132
+2024-07-29,Latin America,132086
+2024-08-05,Latin America,126195
+2024-08-12,Latin America,129416
+2024-08-19,Latin America,125907
+2024-08-26,Latin America,125602
+2024-09-02,Latin America,129835
+2024-09-09,Latin America,128147
+2024-09-16,Latin America,128573
+2024-09-23,Latin America,126731
+2024-09-30,Latin America,129602
+2024-10-07,Latin America,127554
+2024-10-14,Latin America,127396
+2024-10-21,Latin America,130508
+2024-10-28,Latin America,130330
+2024-11-04,Latin America,126004
+2024-11-11,Latin America,133885
+2024-11-18,Latin America,131074
+2024-11-25,Latin America,131989
+2024-12-02,Latin America,132459
+2024-12-09,Latin America,133725
+2024-12-16,Latin America,125420
+2024-12-23,Latin America,129169
+2024-12-30,Latin America,136098
+2025-01-06,Latin America,135448
+2025-01-13,Latin America,140215
+2025-01-20,Latin America,140897
+2025-01-27,Latin America,145088
+2025-02-03,Latin America,143940
+2025-02-10,Latin America,146242
+2025-02-17,Latin America,145863
+2025-02-24,Latin America,149381
+2025-03-03,Latin America,144291
+2025-03-10,Latin America,148048
+2025-03-17,Latin America,147342
+2025-03-24,Latin America,152851
+2025-03-31,Latin America,151870
+2025-04-07,Latin America,147772
+2025-04-14,Latin America,149058
+2025-04-21,Latin America,147360
+2025-04-28,Latin America,150748
+2025-05-05,Latin America,147098
+2025-05-12,Latin America,150181
+2025-05-19,Latin America,148187
+2025-05-26,Latin America,151177
+2025-06-02,Latin America,150661
+2025-06-09,Latin America,151232
+2025-06-16,Latin America,148582
+2025-06-23,Latin America,147911
+2025-06-30,Latin America,147060
+2025-07-07,Latin America,148027
+2025-07-14,Latin America,143437
+2025-07-21,Latin America,147123
+2025-07-28,Latin America,148531
+2025-08-04,Latin America,147068
+2025-08-11,Latin America,149348
+2025-08-18,Latin America,143740
+2025-08-25,Latin America,144029
+2025-09-01,Latin America,148711
+2025-09-08,Latin America,144823
+2025-09-15,Latin America,146328
+2025-09-22,Latin America,145988
+2025-09-29,Latin America,148180
+2025-10-06,Latin America,149797
+2025-10-13,Latin America,144511
+2025-10-20,Latin America,150361
+2025-10-27,Latin America,150453
+2025-11-03,Latin America,144475
+2025-11-10,Latin America,150514
+2025-11-17,Latin America,152617
+2025-11-24,Latin America,149693
+2025-12-01,Latin America,155126
+2025-12-08,Latin America,152214
+2025-12-15,Latin America,146972
+2025-12-22,Latin America,147143
+2024-01-01,Middle East & Africa,60326
+2024-01-08,Middle East & Africa,59137
+2024-01-15,Middle East & Africa,61029
+2024-01-22,Middle East & Africa,61165
+2024-01-29,Middle East & Africa,62271
+2024-02-05,Middle East & Africa,61401
+2024-02-12,Middle East & Africa,62849
+2024-02-19,Middle East & Africa,63219
+2024-02-26,Middle East & Africa,62751
+2024-03-04,Middle East & Africa,65626
+2024-03-11,Middle East & Africa,64405
+2024-03-18,Middle East & Africa,64286
+2024-03-25,Middle East & Africa,64192
+2024-04-01,Middle East & Africa,64489
+2024-04-08,Middle East & Africa,65787
+2024-04-15,Middle East & Africa,63349
+2024-04-22,Middle East & Africa,64754
+2024-04-29,Middle East & Africa,67710
+2024-05-06,Middle East & Africa,65052
+2024-05-13,Middle East & Africa,65890
+2024-05-20,Middle East & Africa,65094
+2024-05-27,Middle East & Africa,64441
+2024-06-03,Middle East & Africa,65759
+2024-06-10,Middle East & Africa,66715
+2024-06-17,Middle East & Africa,63754
+2024-06-24,Middle East & Africa,65104
+2024-07-01,Middle East & Africa,64241
+2024-07-08,Middle East & Africa,66799
+2024-07-15,Middle East & Africa,65575
+2024-07-22,Middle East & Africa,64573
+2024-07-29,Middle East & Africa,64490
+2024-08-05,Middle East & Africa,64312
+2024-08-12,Middle East & Africa,62980
+2024-08-19,Middle East & Africa,66213
+2024-08-26,Middle East & Africa,64574
+2024-09-02,Middle East & Africa,63746
+2024-09-09,Middle East & Africa,64826
+2024-09-16,Middle East & Africa,64447
+2024-09-23,Middle East & Africa,64327
+2024-09-30,Middle East & Africa,67183
+2024-10-07,Middle East & Africa,66954
+2024-10-14,Middle East & Africa,66456
+2024-10-21,Middle East & Africa,68523
+2024-10-28,Middle East & Africa,66038
+2024-11-04,Middle East & Africa,66082
+2024-11-11,Middle East & Africa,67006
+2024-11-18,Middle East & Africa,67942
+2024-11-25,Middle East & Africa,68256
+2024-12-02,Middle East & Africa,70291
+2024-12-09,Middle East & Africa,69756
+2024-12-16,Middle East & Africa,65625
+2024-12-23,Middle East & Africa,66096
+2024-12-30,Middle East & Africa,69287
+2025-01-06,Middle East & Africa,72354
+2025-01-13,Middle East & Africa,71346
+2025-01-20,Middle East & Africa,73265
+2025-01-27,Middle East & Africa,72622
+2025-02-03,Middle East & Africa,75063
+2025-02-10,Middle East & Africa,74140
+2025-02-17,Middle East & Africa,73868
+2025-02-24,Middle East & Africa,77045
+2025-03-03,Middle East & Africa,74525
+2025-03-10,Middle East & Africa,78429
+2025-03-17,Middle East & Africa,76097
+2025-03-24,Middle East & Africa,77231
+2025-03-31,Middle East & Africa,76595
+2025-04-07,Middle East & Africa,77850
+2025-04-14,Middle East & Africa,77224
+2025-04-21,Middle East & Africa,77181
+2025-04-28,Middle East & Africa,78254
+2025-05-05,Middle East & Africa,78021
+2025-05-12,Middle East & Africa,78124
+2025-05-19,Middle East & Africa,77060
+2025-05-26,Middle East & Africa,78880
+2025-06-02,Middle East & Africa,78481
+2025-06-09,Middle East & Africa,78673
+2025-06-16,Middle East & Africa,78958
+2025-06-23,Middle East & Africa,76829
+2025-06-30,Middle East & Africa,76372
+2025-07-07,Middle East & Africa,75965
+2025-07-14,Middle East & Africa,77027
+2025-07-21,Middle East & Africa,75885
+2025-07-28,Middle East & Africa,75904
+2025-08-04,Middle East & Africa,77325
+2025-08-11,Middle East & Africa,76609
+2025-08-18,Middle East & Africa,75293
+2025-08-25,Middle East & Africa,76165
+2025-09-01,Middle East & Africa,77322
+2025-09-08,Middle East & Africa,75255
+2025-09-15,Middle East & Africa,76147
+2025-09-22,Middle East & Africa,76666
+2025-09-29,Middle East & Africa,76798
+2025-10-06,Middle East & Africa,76235
+2025-10-13,Middle East & Africa,77673
+2025-10-20,Middle East & Africa,76839
+2025-10-27,Middle East & Africa,76101
+2025-11-03,Middle East & Africa,79267
+2025-11-10,Middle East & Africa,81691
+2025-11-17,Middle East & Africa,79985
+2025-11-24,Middle East & Africa,82073
+2025-12-01,Middle East & Africa,78837
+2025-12-08,Middle East & Africa,83119
+2025-12-15,Middle East & Africa,77170
+2025-12-22,Middle East & Africa,77912
+2024-01-01,South Asia,140330
+2024-01-08,South Asia,141446
+2024-01-15,South Asia,140654
+2024-01-22,South Asia,145819
+2024-01-29,South Asia,141385
+2024-02-05,South Asia,148074
+2024-02-12,South Asia,142962
+2024-02-19,South Asia,149371
+2024-02-26,South Asia,149574
+2024-03-04,South Asia,148885
+2024-03-11,South Asia,151683
+2024-03-18,South Asia,151153
+2024-03-25,South Asia,154236
+2024-04-01,South Asia,151363
+2024-04-08,South Asia,157196
+2024-04-15,South Asia,154728
+2024-04-22,South Asia,150856
+2024-04-29,South Asia,152848
+2024-05-06,South Asia,152302
+2024-05-13,South Asia,152863
+2024-05-20,South Asia,153555
+2024-05-27,South Asia,153503
+2024-06-03,South Asia,154136
+2024-06-10,South Asia,152426
+2024-06-17,South Asia,153116
+2024-06-24,South Asia,153775
+2024-07-01,South Asia,152809
+2024-07-08,South Asia,155502
+2024-07-15,South Asia,155386
+2024-07-22,South Asia,154088
+2024-07-29,South Asia,153079
+2024-08-05,South Asia,155481
+2024-08-12,South Asia,156421
+2024-08-19,South Asia,149983
+2024-08-26,South Asia,156149
+2024-09-02,South Asia,157789
+2024-09-09,South Asia,149989
+2024-09-16,South Asia,154244
+2024-09-23,South Asia,154225
+2024-09-30,South Asia,159469
+2024-10-07,South Asia,155491
+2024-10-14,South Asia,153596
+2024-10-21,South Asia,158745
+2024-10-28,South Asia,158280
+2024-11-04,South Asia,156654
+2024-11-11,South Asia,158674
+2024-11-18,South Asia,162906
+2024-11-25,South Asia,161000
+2024-12-02,South Asia,162716
+2024-12-09,South Asia,161030
+2024-12-16,South Asia,156820
+2024-12-23,South Asia,155669
+2024-12-30,South Asia,169532
+2025-01-06,South Asia,169907
+2025-01-13,South Asia,169803
+2025-01-20,South Asia,170792
+2025-01-27,South Asia,176414
+2025-02-03,South Asia,173102
+2025-02-10,South Asia,179334
+2025-02-17,South Asia,178474
+2025-02-24,South Asia,178966
+2025-03-03,South Asia,176653
+2025-03-10,South Asia,181723
+2025-03-17,South Asia,180545
+2025-03-24,South Asia,180853
+2025-03-31,South Asia,183258
+2025-04-07,South Asia,183538
+2025-04-14,South Asia,179981
+2025-04-21,South Asia,185514
+2025-04-28,South Asia,184164
+2025-05-05,South Asia,184233
+2025-05-12,South Asia,179650
+2025-05-19,South Asia,181117
+2025-05-26,South Asia,180186
+2025-06-02,South Asia,184698
+2025-06-09,South Asia,181850
+2025-06-16,South Asia,188734
+2025-06-23,South Asia,182150
+2025-06-30,South Asia,186665
+2025-07-07,South Asia,183569
+2025-07-14,South Asia,183662
+2025-07-21,South Asia,183169
+2025-07-28,South Asia,181053
+2025-08-04,South Asia,183082
+2025-08-11,South Asia,185357
+2025-08-18,South Asia,180468
+2025-08-25,South Asia,184364
+2025-09-01,South Asia,176962
+2025-09-08,South Asia,187673
+2025-09-15,South Asia,185854
+2025-09-22,South Asia,182028
+2025-09-29,South Asia,183913
+2025-10-06,South Asia,185343
+2025-10-13,South Asia,188834
+2025-10-20,South Asia,186922
+2025-10-27,South Asia,189803
+2025-11-03,South Asia,193407
+2025-11-10,South Asia,192065
+2025-11-17,South Asia,189373
+2025-11-24,South Asia,193954
+2025-12-01,South Asia,188696
+2025-12-08,South Asia,194246
+2025-12-15,South Asia,184109
+2025-12-22,South Asia,188854
+2024-01-01,Southeast Asia,69528
+2024-01-08,Southeast Asia,71262
+2024-01-15,Southeast Asia,71822
+2024-01-22,Southeast Asia,69578
+2024-01-29,Southeast Asia,70789
+2024-02-05,Southeast Asia,72121
+2024-02-12,Southeast Asia,71979
+2024-02-19,Southeast Asia,73538
+2024-02-26,Southeast Asia,72075
+2024-03-04,Southeast Asia,72533
+2024-03-11,Southeast Asia,74069
+2024-03-18,Southeast Asia,72972
+2024-03-25,Southeast Asia,72406
+2024-04-01,Southeast Asia,72684
+2024-04-08,Southeast Asia,72745
+2024-04-15,Southeast Asia,72757
+2024-04-22,Southeast Asia,72606
+2024-04-29,Southeast Asia,72147
+2024-05-06,Southeast Asia,74294
+2024-05-13,Southeast Asia,73983
+2024-05-20,Southeast Asia,72530
+2024-05-27,Southeast Asia,72101
+2024-06-03,Southeast Asia,72652
+2024-06-10,Southeast Asia,72841
+2024-06-17,Southeast Asia,72144
+2024-06-24,Southeast Asia,69843
+2024-07-01,Southeast Asia,73145
+2024-07-08,Southeast Asia,70896
+2024-07-15,Southeast Asia,68464
+2024-07-22,Southeast Asia,69691
+2024-07-29,Southeast Asia,72246
+2024-08-05,Southeast Asia,71846
+2024-08-12,Southeast Asia,71293
+2024-08-19,Southeast Asia,72200
+2024-08-26,Southeast Asia,69511
+2024-09-02,Southeast Asia,69440
+2024-09-09,Southeast Asia,69770
+2024-09-16,Southeast Asia,71865
+2024-09-23,Southeast Asia,70648
+2024-09-30,Southeast Asia,68310
+2024-10-07,Southeast Asia,69572
+2024-10-14,Southeast Asia,69883
+2024-10-21,Southeast Asia,69873
+2024-10-28,Southeast Asia,70876
+2024-11-04,Southeast Asia,69905
+2024-11-11,Southeast Asia,69966
+2024-11-18,Southeast Asia,69699
+2024-11-25,Southeast Asia,71741
+2024-12-02,Southeast Asia,69973
+2024-12-09,Southeast Asia,72322
+2024-12-16,Southeast Asia,70508
+2024-12-23,Southeast Asia,70930
+2024-12-30,Southeast Asia,72534
+2025-01-06,Southeast Asia,77433
+2025-01-13,Southeast Asia,81722
+2025-01-20,Southeast Asia,83319
+2025-01-27,Southeast Asia,86182
+2025-02-03,Southeast Asia,90193
+2025-02-10,Southeast Asia,94446
+2025-02-17,Southeast Asia,99401
+2025-02-24,Southeast Asia,101788
+2025-03-03,Southeast Asia,105896
+2025-03-10,Southeast Asia,108278
+2025-03-17,Southeast Asia,108874
+2025-03-24,Southeast Asia,115221
+2025-03-31,Southeast Asia,117105
+2025-04-07,Southeast Asia,121758
+2025-04-14,Southeast Asia,123171
+2025-04-21,Southeast Asia,124523
+2025-04-28,Southeast Asia,129380
+2025-05-05,Southeast Asia,132462
+2025-05-12,Southeast Asia,132318
+2025-05-19,Southeast Asia,135533
+2025-05-26,Southeast Asia,135925
+2025-06-02,Southeast Asia,140008
+2025-06-09,Southeast Asia,143997
+2025-06-16,Southeast Asia,144998
+2025-06-23,Southeast Asia,149486
+2025-06-30,Southeast Asia,153869
+2025-07-07,Southeast Asia,154827
+2025-07-14,Southeast Asia,151534
+2025-07-21,Southeast Asia,159450
+2025-07-28,Southeast Asia,156804
+2025-08-04,Southeast Asia,161963
+2025-08-11,Southeast Asia,165426
+2025-08-18,Southeast Asia,167326
+2025-08-25,Southeast Asia,169010
+2025-09-01,Southeast Asia,174197
+2025-09-08,Southeast Asia,176283
+2025-09-15,Southeast Asia,179843
+2025-09-22,Southeast Asia,180588
+2025-09-29,Southeast Asia,182665
+2025-10-06,Southeast Asia,189269
+2025-10-13,Southeast Asia,191970
+2025-10-20,Southeast Asia,188964
+2025-10-27,Southeast Asia,196829
+2025-11-03,Southeast Asia,192877
+2025-11-10,Southeast Asia,208469
+2025-11-17,Southeast Asia,205254
+2025-11-24,Southeast Asia,211114
+2025-12-01,Southeast Asia,211660
+2025-12-08,Southeast Asia,220528
+2025-12-15,Southeast Asia,213262
+2025-12-22,Southeast Asia,210667

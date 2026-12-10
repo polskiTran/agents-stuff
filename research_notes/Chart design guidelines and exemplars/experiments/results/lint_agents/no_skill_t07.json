@@ -1,0 +1,105 @@
+{
+ "script": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/agent_charts/no_skill/out/t07.py",
+ "figures": [
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 200,
+   "findings": [
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.1 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 7.5,
+      "fig_width_in": 8.0,
+      "doc_pt": 6.1,
+      "slide_pt": 9.4,
+      "all_sizes_pt": [
+       7.5,
+       8.0,
+       8.5,
+       9.0,
+       9.5,
+       14.5
+      ]
+     }
+    },
+    {
+     "check": "text_contrast",
+     "severity": "warn",
+     "message": "21 text items below 4.5:1 contrast",
+     "evidence": {
+      "items": [
+       {
+        "text": "31",
+        "color": "#7d8086",
+        "background": "#ffffff",
+        "ratio": 3.96
+       },
+       {
+        "text": "222  /  294",
+        "color": "#7d8086",
+        "background": "#ffffff",
+        "ratio": 3.96
+       },
+       {
+        "text": "28",
+        "color": "#7d8086",
+        "background": "#ffffff",
+        "ratio": 3.96
+       },
+       {
+        "text": "204  /  664",
+        "color": "#7d8086",
+        "background": "#ffffff",
+        "ratio": 3.96
+       },
+       {
+        "text": "25",
+        "color": "#7d8086",
+        "background": "#ffffff",
+        "ratio": 3.96
+       },
+       {
+        "text": "332  /  807",
+        "color": "#7d8086",
+        "background": "#ffffff",
+        "ratio": 3.96
+       },
+       {
+        "text": "34",
+        "color": "#7d8086",
+        "background": "#ffffff",
+        "ratio": 3.96
+       },
+       {
+        "text": "689  /  364",
+        "color": "#7d8086",
+        "background": "#ffffff",
+        "ratio": 3.96
+       }
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       "Net Promoter Score"
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/agent_charts/no_skill/out/t07.png"
+  }
+ ]
+}

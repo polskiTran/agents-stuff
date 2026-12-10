@@ -1,0 +1,1685 @@
+{
+ "script": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/plant_defects.py",
+ "figures": [
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "text_clipped",
+     "severity": "fail",
+     "message": "text runs past the figure edge and is cut off",
+     "evidence": {
+      "texts": [
+       "Smart Home Devices & Accessories",
+       "13.9%  (180 orders)"
+      ]
+     }
+    },
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       11.5,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       "Refunds as a share of orders (95% interval)"
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/G01.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "text_clipped",
+     "severity": "fail",
+     "message": "text runs past the figure edge and is cut off",
+     "evidence": {
+      "texts": [
+       "Smart Home Devices & Accessories"
+      ]
+     }
+    },
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "bar_baseline",
+     "severity": "fail",
+     "message": "bars start at 0.012, not zero, so lengths exaggerate differences",
+     "evidence": {
+      "axis_min": 0.012
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       "Refunds as a share of orders"
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/D01.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "text_overlap",
+     "severity": "fail",
+     "message": "45 pairs of text overlap",
+     "evidence": {
+      "pairs": [
+       {
+        "a": "Home & Kitchen Appliances",
+        "b": "Toys, Games & Hobbies",
+        "pixels": 1610
+       },
+       {
+        "a": "Home & Kitchen Appliances",
+        "b": "Sports & Outdoor Equipment",
+        "pixels": 1315
+       },
+       {
+        "a": "Home & Kitchen Appliances",
+        "b": "Consumer Electronics & Audio",
+        "pixels": 978
+       },
+       {
+        "a": "Home & Kitchen Appliances",
+        "b": "Pet Supplies & Accessories",
+        "pixels": 137
+       },
+       {
+        "a": "Toys, Games & Hobbies",
+        "b": "Sports & Outdoor Equipment",
+        "pixels": 1532
+       },
+       {
+        "a": "Toys, Games & Hobbies",
+        "b": "Consumer Electronics & Audio",
+        "pixels": 1114
+       },
+       {
+        "a": "Toys, Games & Hobbies",
+        "b": "Pet Supplies & Accessories",
+        "pixels": 534
+       },
+       {
+        "a": "Sports & Outdoor Equipment",
+        "b": "Consumer Electronics & Audio",
+        "pixels": 1855
+       }
+      ]
+     }
+    },
+    {
+     "check": "text_clipped",
+     "severity": "fail",
+     "message": "text runs past the figure edge and is cut off",
+     "evidence": {
+      "texts": [
+       "Furniture & Home Decor"
+      ]
+     }
+    },
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "text_contrast",
+     "severity": "warn",
+     "message": "1 text items below 4.5:1 contrast",
+     "evidence": {
+      "items": [
+       {
+        "text": "Smart Home Devices & Accessori",
+        "color": "#5b6470",
+        "background": "#cacdd1",
+        "ratio": 3.76
+       }
+      ]
+     }
+    },
+    {
+     "check": "bar_order",
+     "severity": "warn",
+     "message": "bars are not sorted by value (fine only if the categories have a natural order)",
+     "evidence": {
+      "n_bars": 14
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       "Refund rate"
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/D02.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "text_clipped",
+     "severity": "fail",
+     "message": "text runs past the figure edge and is cut off",
+     "evidence": {
+      "texts": [
+       "Smart Home Devices & Accessories"
+      ]
+     }
+    },
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "bar_order",
+     "severity": "warn",
+     "message": "bars are not sorted by value (fine only if the categories have a natural order)",
+     "evidence": {
+      "n_bars": 14
+     }
+    },
+    {
+     "check": "too_many_colours",
+     "severity": "warn",
+     "message": "14 distinct series colours",
+     "evidence": {}
+    },
+    {
+     "check": "cvd_collapse",
+     "severity": "warn",
+     "message": "two series colours differ by only 0.7 for colour-blind readers",
+     "evidence": {
+      "pair": [
+       "#ff7f0e",
+       "#2ca02c"
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       "Refunds as a share of orders"
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/D03.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       12.0,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       "Weekly active users"
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/G02.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 100,
+   "findings": [
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 2.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 7.0,
+      "fig_width_in": 16.0,
+      "doc_pt": 2.8,
+      "slide_pt": 4.4,
+      "all_sizes_pt": [
+       7.0,
+       8.0,
+       11.0
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       "Weekly active users"
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/D15.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "legend_order",
+     "severity": "warn",
+     "message": "legend order differs from the order of the lines at the right edge",
+     "evidence": {
+      "legend": [
+       "Eastern Europe",
+       "Latin America",
+       "Middle East & Africa",
+       "North America",
+       "South Asia",
+       "Southeast Asia",
+       "Western Europe"
+      ],
+      "lines_top_to_bottom": [
+       "North America",
+       "Western Europe",
+       "Southeast Asia",
+       "South Asia",
+       "Latin America",
+       "Eastern Europe",
+       "Middle East & Africa"
+      ]
+     }
+    },
+    {
+     "check": "legend_covers_data",
+     "severity": "warn",
+     "message": "legend box sits on top of data (3% of its area)",
+     "evidence": {
+      "fraction": 0.033
+     }
+    },
+    {
+     "check": "cvd_collapse",
+     "severity": "warn",
+     "message": "two series colours differ by only 0.7 for colour-blind readers",
+     "evidence": {
+      "pair": [
+       "#ff7f0e",
+       "#2ca02c"
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       "Weekly active users"
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/D04.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "legend_for_few_lines",
+     "severity": "info",
+     "message": "legend for 2 lines; direct labels at line ends read faster",
+     "evidence": {
+      "labels": [
+       "Southeast Asia",
+       "South Asia"
+      ]
+     }
+    },
+    {
+     "check": "legend_covers_data",
+     "severity": "warn",
+     "message": "legend box sits on top of data (5% of its area)",
+     "evidence": {
+      "fraction": 0.052
+     }
+    },
+    {
+     "check": "cvd_collapse",
+     "severity": "warn",
+     "message": "two series colours differ by only 3.9 for colour-blind readers",
+     "evidence": {
+      "pair": [
+       "#d62728",
+       "#2ca02c"
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       "Weekly active users"
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/D05.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "text_clipped",
+     "severity": "fail",
+     "message": "text runs past the figure edge and is cut off",
+     "evidence": {
+      "texts": [
+       "A typical Enterprise order is about $1,2"
+      ]
+     }
+    },
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       11.5,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       "Order value (log scale)"
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/G03.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "cvd_collapse",
+     "severity": "warn",
+     "message": "two series colours differ by only 5.6 for colour-blind readers",
+     "evidence": {
+      "pair": [
+       "#1f6fd1",
+       "#1f77b4"
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       "Average order value"
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/D11.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "text_clipped",
+     "severity": "fail",
+     "message": "text runs past the figure edge and is cut off",
+     "evidence": {
+      "texts": [
+       "Saved cards (B) lifted conversion by 0.7",
+       "Difference from control with 95% interva"
+      ]
+     }
+    },
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       11.5,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [
+       "Conversion (primary)",
+       "Refund requests (guardrail)"
+      ],
+      "xlabels": [
+       "Difference from control, percentage points",
+       "Difference from control, percentage points"
+      ],
+      "ylabels": [
+       "",
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/G04.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "bar_baseline",
+     "severity": "fail",
+     "message": "bars start at 0.04, not zero, so lengths exaggerate differences",
+     "evidence": {
+      "axis_min": 0.04
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       "Conversion rate"
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/D12.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "text_clipped",
+     "severity": "fail",
+     "message": "text runs past the figure edge and is cut off",
+     "evidence": {
+      "texts": [
+       "Social grew from 5% to 22% of revenue si"
+      ]
+     }
+    },
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       12.0,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       "Share of quarterly revenue"
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/G05.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "text_overlap",
+     "severity": "fail",
+     "message": "1 pairs of text overlap",
+     "evidence": {
+      "pairs": [
+       {
+        "a": "Source: synthetic retail data, experimen",
+        "b": "Affiliates",
+        "pixels": 393
+       }
+      ]
+     }
+    },
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [
+       "2022",
+       "2023",
+       "2024",
+       "2025"
+      ],
+      "xlabels": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ylabels": [
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/D13.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "text_clipped",
+     "severity": "fail",
+     "message": "text runs past the figure edge and is cut off",
+     "evidence": {
+      "texts": [
+       "Support tickets are outpacing revenue: t"
+      ]
+     }
+    },
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       12.0,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       "Support tickets per $1M of revenue"
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/G06.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "dual_axis",
+     "severity": "fail",
+     "message": "two value scales share one plot area (twin axes)",
+     "evidence": {
+      "ylabels": [
+       "Revenue ($M)",
+       "Support tickets"
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       "",
+       ""
+      ],
+      "ylabels": [
+       "Revenue ($M)",
+       "Support tickets"
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/D06.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "text_clipped",
+     "severity": "fail",
+     "message": "text runs past the figure edge and is cut off",
+     "evidence": {
+      "texts": [
+       "NPS rose in 8 of 10 segments; Enterprise"
+      ]
+     }
+    },
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       11.5,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       "Net Promoter Score"
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/G07.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       11.5,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       "Net Promoter Score"
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/D07.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "text_clipped",
+     "severity": "fail",
+     "message": "text runs past the figure edge and is cut off",
+     "evidence": {
+      "texts": [
+       "Strongly agree"
+      ]
+     }
+    },
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.5 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.0,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.5,
+      "slide_pt": 10.0,
+      "all_sizes_pt": [
+       10.0,
+       10.5,
+       11.0,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       "Share of respondents (disagree to the left, agree to the right)"
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/G08.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "text_clipped",
+     "severity": "fail",
+     "message": "text runs past the figure edge and is cut off",
+     "evidence": {
+      "texts": [
+       "Strongly agree"
+      ]
+     }
+    },
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.5 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.0,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.5,
+      "slide_pt": 10.0,
+      "all_sizes_pt": [
+       10.0,
+       10.5,
+       11.0,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "text_contrast",
+     "severity": "fail",
+     "message": "18 text items below 4.5:1 contrast",
+     "evidence": {
+      "items": [
+       {
+        "text": "34%",
+        "color": "#ffffff",
+        "background": "#f3b27a",
+        "ratio": 1.83
+       },
+       {
+        "text": "14%",
+        "color": "#ffffff",
+        "background": "#f3b27a",
+        "ratio": 1.83
+       },
+       {
+        "text": "14%",
+        "color": "#ffffff",
+        "background": "#f3b27a",
+        "ratio": 1.83
+       },
+       {
+        "text": "9%",
+        "color": "#ffffff",
+        "background": "#f3b27a",
+        "ratio": 1.83
+       },
+       {
+        "text": "7%",
+        "color": "#ffffff",
+        "background": "#f3b27a",
+        "ratio": 1.83
+       },
+       {
+        "text": "8%",
+        "color": "#ffffff",
+        "background": "#f3b27a",
+        "ratio": 1.83
+       },
+       {
+        "text": "20%",
+        "color": "#ffffff",
+        "background": "#d9dde2",
+        "ratio": 1.36
+       },
+       {
+        "text": "29%",
+        "color": "#ffffff",
+        "background": "#d9dde2",
+        "ratio": 1.36
+       }
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       "Share of respondents (disagree to the left, agree to the right)"
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/D14.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "text_clipped",
+     "severity": "fail",
+     "message": "text runs past the figure edge and is cut off",
+     "evidence": {
+      "texts": [
+       "100",
+       "150",
+       "200",
+       "250",
+       "300",
+       "350",
+       "400",
+       "Orders per hour"
+      ]
+     }
+    },
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/G09.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "text_clipped",
+     "severity": "fail",
+     "message": "text runs past the figure edge and is cut off",
+     "evidence": {
+      "texts": [
+       "100",
+       "150",
+       "200",
+       "250",
+       "300",
+       "350",
+       "400",
+       "Orders per hour"
+      ]
+     }
+    },
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "colormap_diverging_one_sign",
+     "severity": "warn",
+     "message": "diverging map on data with one sign; a sequential map fits",
+     "evidence": {
+      "cmap": "jet",
+      "kind": "diverging",
+      "lightness_turns": 1,
+      "extreme_at": 0.64,
+      "L_range": [
+       0.27,
+       0.95
+      ],
+      "vmin": 0.0,
+      "vmax": 435,
+      "data_min": 1.0,
+      "data_max": 435.0
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/D08.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "text_clipped",
+     "severity": "fail",
+     "message": "text runs past the figure edge and is cut off",
+     "evidence": {
+      "texts": [
+       "100",
+       "150",
+       "200",
+       "250",
+       "300",
+       "350",
+       "400",
+       "Orders per hour"
+      ]
+     }
+    },
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/D09.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "text_clipped",
+     "severity": "fail",
+     "message": "text runs past the figure edge and is cut off",
+     "evidence": {
+      "texts": [
+       "\u22121.00",
+       "\u22120.75",
+       "\u22120.50",
+       "\u22120.25",
+       "0.00",
+       "0.25",
+       "0.50",
+       "0.75"
+      ]
+     }
+    },
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.8 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.5,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.8,
+      "slide_pt": 10.5,
+      "all_sizes_pt": [
+       10.5,
+       11.0,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "rotated_labels",
+     "severity": "warn",
+     "message": "7 rotated labels; horizontal bars or fewer ticks read better",
+     "evidence": {
+      "examples": [
+       "Tenure",
+       "Monthly spend",
+       "Sessions / week",
+       "Pages / session"
+      ]
+     }
+    },
+    {
+     "check": "text_contrast",
+     "severity": "warn",
+     "message": "3 text items below 4.5:1 contrast",
+     "evidence": {
+      "items": [
+       {
+        "text": "0.63",
+        "color": "#ffffff",
+        "background": "#ce5146",
+        "ratio": 4.29
+       },
+       {
+        "text": "-0.56",
+        "color": "#ffffff",
+        "background": "#4f9ac7",
+        "ratio": 3.1
+       },
+       {
+        "text": "-0.58",
+        "color": "#ffffff",
+        "background": "#4c98c6",
+        "ratio": 3.18
+       }
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/G10.png"
+  },
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 160,
+   "findings": [
+    {
+     "check": "text_clipped",
+     "severity": "fail",
+     "message": "text runs past the figure edge and is cut off",
+     "evidence": {
+      "texts": [
+       "monthly_spend_usd",
+       "sessions_per_week",
+       "pages_per_session",
+       "support_tickets_90d",
+       "churn_risk_score",
+       "\u22120.4",
+       "\u22120.2"
+      ]
+     }
+    },
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.5 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 10.0,
+      "fig_width_in": 10.0,
+      "doc_pt": 6.5,
+      "slide_pt": 10.0,
+      "all_sizes_pt": [
+       10.0,
+       10.5,
+       12.5,
+       13.0,
+       17.0
+      ]
+     }
+    },
+    {
+     "check": "rotated_labels",
+     "severity": "warn",
+     "message": "8 rotated labels; horizontal bars or fewer ticks read better",
+     "evidence": {
+      "examples": [
+       "tenure_months",
+       "monthly_spend_usd",
+       "sessions_per_week",
+       "pages_per_session"
+      ]
+     }
+    },
+    {
+     "check": "text_contrast",
+     "severity": "fail",
+     "message": "14 text items below 4.5:1 contrast",
+     "evidence": {
+      "items": [
+       {
+        "text": "1.00",
+        "color": "#1f2328",
+        "background": "#b30326",
+        "ratio": 2.23
+       },
+       {
+        "text": "-0.51",
+        "color": "#1f2328",
+        "background": "#475fd0",
+        "ratio": 2.87
+       },
+       {
+        "text": "1.00",
+        "color": "#1f2328",
+        "background": "#b30326",
+        "ratio": 2.23
+       },
+       {
+        "text": "1.00",
+        "color": "#1f2328",
+        "background": "#b30326",
+        "ratio": 2.23
+       },
+       {
+        "text": "1.00",
+        "color": "#1f2328",
+        "background": "#b30326",
+        "ratio": 2.23
+       },
+       {
+        "text": "1.00",
+        "color": "#1f2328",
+        "background": "#b30326",
+        "ratio": 2.23
+       },
+       {
+        "text": "-0.56",
+        "color": "#1f2328",
+        "background": "#3c4fc3",
+        "ratio": 2.33
+       },
+       {
+        "text": "-0.51",
+        "color": "#1f2328",
+        "background": "#475fd0",
+        "ratio": 2.87
+       }
+      ]
+     }
+    },
+    {
+     "check": "colormap_not_centred",
+     "severity": "fail",
+     "message": "diverging map's neutral colour sits at 0.21, not zero",
+     "evidence": {
+      "cmap": "coolwarm",
+      "kind": "diverging",
+      "lightness_turns": 1,
+      "extreme_at": 0.5,
+      "L_range": [
+       0.48,
+       0.9
+      ],
+      "vmin": -0.5760080366655593,
+      "vmax": 1.0,
+      "data_min": -0.5760080366655593,
+      "data_max": 1.0
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/planted/D10.png"
+  }
+ ]
+}

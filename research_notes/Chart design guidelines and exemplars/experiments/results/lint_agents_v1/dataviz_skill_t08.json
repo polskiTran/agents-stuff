@@ -1,0 +1,76 @@
+{
+ "script": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/agent_charts/dataviz_skill/out/t08.py",
+ "figures": [
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 200,
+   "findings": [
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.4 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 7.9,
+      "fig_width_in": 8.0,
+      "doc_pt": 6.4,
+      "slide_pt": 9.9,
+      "all_sizes_pt": [
+       7.9,
+       8.6,
+       9.4,
+       10.1,
+       13.7
+      ]
+     }
+    },
+    {
+     "check": "text_on_line",
+     "severity": "warn",
+     "message": "5 text items are drawn across a line",
+     "evidence": {
+      "items": [
+       {
+        "text": "16%",
+        "pixels": 15
+       },
+       {
+        "text": "15%",
+        "pixels": 11
+       },
+       {
+        "text": "25%",
+        "pixels": 10
+       },
+       {
+        "text": "29%",
+        "pixels": 14
+       },
+       {
+        "text": "20%",
+        "pixels": 19
+       }
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/agent_charts/dataviz_skill/out/t08.png"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+variant,users,conversions,refund_requests
+Control,48210,2018,697
+A: one-page checkout,48105,2040,736
+B: saved cards,48330,2380,675
+C: urgency banner,48020,2274,937

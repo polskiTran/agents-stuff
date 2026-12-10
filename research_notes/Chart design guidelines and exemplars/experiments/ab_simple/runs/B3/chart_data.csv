@@ -1,0 +1,8 @@
+channel,trials,paid,rate_pct,lo95_pct,hi95_pct
+Partner webinars,140,25,17.86,12.4,25.03
+Referral,1250,165,13.2,11.44,15.19
+Email,1900,171,9.0,7.79,10.37
+Organic search,4800,422,8.79,8.02,9.63
+Paid search,3900,296,7.59,6.8,8.46
+Social ads,2700,135,5.0,4.24,5.89
+All channels,14690,1214,8.26,,

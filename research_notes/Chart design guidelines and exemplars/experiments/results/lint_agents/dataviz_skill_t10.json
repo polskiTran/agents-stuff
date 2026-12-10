@@ -1,0 +1,92 @@
+{
+ "script": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/agent_charts/dataviz_skill/out/t10.py",
+ "figures": [
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 200,
+   "findings": [
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 6.4 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 7.9,
+      "fig_width_in": 8.0,
+      "doc_pt": 6.4,
+      "slide_pt": 9.9,
+      "all_sizes_pt": [
+       7.9,
+       8.6,
+       9.4,
+       10.1,
+       13.7
+      ]
+     }
+    },
+    {
+     "check": "text_contrast",
+     "severity": "warn",
+     "message": "6 text items below 4.5:1 contrast",
+     "evidence": {
+      "items": [
+       {
+        "text": "0.50",
+        "color": "#ffffff",
+        "background": "#4893e8",
+        "ratio": 3.17
+       },
+       {
+        "text": "0.09",
+        "color": "#666666",
+        "background": "#d5e3f3",
+        "ratio": 4.41
+       },
+       {
+        "text": "\u22120.56",
+        "color": "#ffffff",
+        "background": "#d45450",
+        "ratio": 4.05
+       },
+       {
+        "text": "\u22120.51",
+        "color": "#ffffff",
+        "background": "#dd6762",
+        "ratio": 3.39
+       },
+       {
+        "text": "\u22120.09",
+        "color": "#666666",
+        "background": "#f3dbd9",
+        "ratio": 4.36
+       },
+       {
+        "text": "\u22120.58",
+        "color": "#ffffff",
+        "background": "#d3514e",
+        "ratio": 4.15
+       }
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/agent_charts/dataviz_skill/out/t10.png"
+  }
+ ]
+}

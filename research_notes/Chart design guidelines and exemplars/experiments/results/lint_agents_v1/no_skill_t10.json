@@ -1,0 +1,105 @@
+{
+ "script": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/agent_charts/no_skill/out/t10.py",
+ "figures": [
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 200,
+   "findings": [
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 5.7 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 7.0,
+      "fig_width_in": 8.0,
+      "doc_pt": 5.7,
+      "slide_pt": 8.8,
+      "all_sizes_pt": [
+       7.0,
+       7.5,
+       8.5,
+       14.5
+      ]
+     }
+    },
+    {
+     "check": "text_contrast",
+     "severity": "warn",
+     "message": "17 text items below 4.5:1 contrast",
+     "evidence": {
+      "items": [
+       {
+        "text": "+0.09",
+        "color": "#7d8086",
+        "background": "#e2ecfb",
+        "ratio": 3.32
+       },
+       {
+        "text": "\u22120.09",
+        "color": "#7d8086",
+        "background": "#f8e5dd",
+        "ratio": 3.25
+       },
+       {
+        "text": "+0.01",
+        "color": "#7d8086",
+        "background": "#f1f6fd",
+        "ratio": 3.65
+       },
+       {
+        "text": "+0.01",
+        "color": "#7d8086",
+        "background": "#f1f6fd",
+        "ratio": 3.65
+       },
+       {
+        "text": "\u22120.03",
+        "color": "#7d8086",
+        "background": "#fcf1ec",
+        "ratio": 3.57
+       },
+       {
+        "text": "0.00",
+        "color": "#7d8086",
+        "background": "#f3f7fe",
+        "ratio": 3.69
+       },
+       {
+        "text": "\u22120.04",
+        "color": "#7d8086",
+        "background": "#fbeee9",
+        "ratio": 3.49
+       },
+       {
+        "text": "\u22120.04",
+        "color": "#7d8086",
+        "background": "#fbede7",
+        "ratio": 3.46
+       }
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [
+       "Correlation (r)"
+      ],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/agent_charts/no_skill/out/t10.png"
+  }
+ ]
+}

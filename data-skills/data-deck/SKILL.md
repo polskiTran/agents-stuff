@@ -64,8 +64,8 @@ Then check the list in this order. The order is the priority:
 ### 5. Build the slides
 
 - Each slide reads without the talk: a full-sentence title, axis and unit labels, and one line saying what the figure shows.
-- Every number the title or the slide text cites appears on the figure beside its mark. Every colour is named in a legend on the slide, never only in the speaker notes. A chart with many marks, such as one row per carrier, labels each row's value or shows them in a column beside it.
-- Each figure makes one comparison.
+- Every number the title or the slide text cites appears on the figure beside its mark. Every colour is named on the slide, by a label beside its mark or by a legend, never only in the speaker notes. A chart with many marks, such as one row per carrier, labels each row's value or shows them in a column beside it.
+- Each figure makes one comparison. Build each chart with the `data-visualization` skill, for the slide medium.
 - A slide that needs more than about two minutes holds too much. Cut content before splitting the slide.
 - Size every piece of text to read easily from the back row. Leave out text the reader does not need to read.
 - Any theme works within these constraints:

@@ -1,0 +1,12 @@
+# Chart notes
+
+- **t01** · Ranked horizontal bar chart with 95% confidence whiskers and refund/order counts · Smart home devices (13.9%, but on only 180 orders) and women’s apparel (8.9%, and the most refunds at 840) have the highest refund rates, roughly 2–3× the 4.6% all-category rate.
+- **t02** · Line chart with one highlighted region, others muted and directly labelled with their two-year change · Southeast Asia’s weekly active users tripled during 2025, while every other region grew by a third or less and North America was flat (−3%).
+- **t03** · Log-scale strip plot of every order with each segment’s median and middle-50% band · The median order is $37 for Consumer, $99 for SMB and $1,232 for Enterprise (about 3×, then 12×), and Enterprise values vary widely across only 40 orders.
+- **t04** · Dot-and-interval chart of change vs control, one panel for the primary metric and one for the guardrail · Saved cards (B) lifted conversion 17.6% with no detectable change in refund requests, while the urgency banner (C) also lifted conversion but raised refund requests 35%, breaching the guardrail.
+- **t05** · Line chart of each channel’s share of revenue, with the two movers highlighted · Social grew from 5% to 22% of revenue and overtook paid search in Q3 2025, while paid search fell from 33% to 18% and also shrank in dollars.
+- **t06** · Indexed line chart (January 2023 = 100) on one shared axis instead of a dual axis · Support tickets tracked revenue through 2024 but have outgrown it since early 2025 (+134% vs +66%), pushing tickets per $1M of revenue from about 410 to 587.
+- **t07** · Dumbbell chart (2024 to 2025) grouped by tier, with change and respondent counts · NPS dropped 12 points in Enterprise EMEA and 9 in Public sector, while the other eight segments rose 3 to 6 points.
+- **t08** · Diverging stacked bar chart (disagree left, agree right) with neutral answers shown separately · 59% of customers disagree that the new pricing is easy to understand, far behind every other statement, while delivery, app navigation and recommending the service each get about 72% agreement.
+- **t09** · Annotated sequential heatmap of day of week by hour · Orders peak at weekday lunchtime (12–2 pm) and on Sunday evenings (7–10 pm, with Sunday 8 pm the busiest hour), and weekends have no lunchtime peak.
+- **t10** · Lower-triangle diverging correlation heatmap with every coefficient printed · Churn risk rises with support tickets (r = +0.63) and falls with NPS (−0.58) and tenure (−0.51), while discount rate is unrelated to every metric.

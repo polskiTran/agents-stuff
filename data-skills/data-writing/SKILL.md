@@ -70,7 +70,7 @@ Write these as a short list:
 - **The objection.** The first thing a skeptical reader will say: "that is seasonality", "the two groups were different to begin with", "the question was worded differently". Then name the comparison in the analysis that answers it. If no comparison answers it, the objection goes into limitations and you tell the user.
 - **The running example.** One concrete case that every section returns to: one customer, one market, one test, one survey question.
 - **The known-truth model.** Use it when the document argues that a method is right or wrong. Build the smallest case where the true answer is known by construction, and compute the naive answer beside it. Skip it when the document reports a result and makes no claim about a method.
-- **The figures.** List them in order, each with one sentence that says what the figure shows. Each figure makes one comparison. Read the sentences alone, top to bottom: they should make the argument without the prose.
+- **The figures.** List them in order, each with one sentence that says what the figure shows. Each figure makes one comparison. Read the sentences alone, top to bottom: they should make the argument without the prose. Build each figure with the `data-visualization` skill, where its sentence becomes the chart's claim.
 
 **Done when** the objection has its comparison or its place in limitations, and every figure has its sentence.
 

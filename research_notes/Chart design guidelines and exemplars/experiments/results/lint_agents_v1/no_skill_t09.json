@@ -1,0 +1,106 @@
+{
+ "script": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/agent_charts/no_skill/out/t09.py",
+ "figures": [
+  {
+   "size_px": [
+    1600,
+    1000
+   ],
+   "dpi": 200,
+   "findings": [
+    {
+     "check": "small_text",
+     "severity": "fail",
+     "message": "smallest text is 5.3 pt when the figure fills a 6.5 in column",
+     "evidence": {
+      "smallest_pt": 6.5,
+      "fig_width_in": 8.0,
+      "doc_pt": 5.3,
+      "slide_pt": 8.1,
+      "all_sizes_pt": [
+       6.5,
+       7.5,
+       8.0,
+       8.5,
+       14.5
+      ]
+     }
+    },
+    {
+     "check": "text_contrast",
+     "severity": "warn",
+     "message": "23 text items below 4.5:1 contrast",
+     "evidence": {
+      "items": [
+       {
+        "text": "275",
+        "color": "#ffffff",
+        "background": "#4a78cb",
+        "ratio": 4.34
+       },
+       {
+        "text": "81",
+        "color": "#575b62",
+        "background": "#b5d3fd",
+        "ratio": 4.45
+       },
+       {
+        "text": "93",
+        "color": "#575b62",
+        "background": "#aecefc",
+        "ratio": 4.23
+       },
+       {
+        "text": "93",
+        "color": "#575b62",
+        "background": "#aecefc",
+        "ratio": 4.23
+       },
+       {
+        "text": "268",
+        "color": "#ffffff",
+        "background": "#4d7bce",
+        "ratio": 4.17
+       },
+       {
+        "text": "101",
+        "color": "#575b62",
+        "background": "#a8cafb",
+        "ratio": 4.06
+       },
+       {
+        "text": "119",
+        "color": "#575b62",
+        "background": "#9cc2f9",
+        "ratio": 3.74
+       },
+       {
+        "text": "94",
+        "color": "#575b62",
+        "background": "#accdfb",
+        "ratio": 4.18
+       }
+      ]
+     }
+    },
+    {
+     "check": "titles",
+     "severity": "info",
+     "message": "title and axis text",
+     "evidence": {
+      "titles": [
+       "Orders per hour"
+      ],
+      "xlabels": [
+       ""
+      ],
+      "ylabels": [
+       ""
+      ]
+     }
+    }
+   ],
+   "file": "/Users/polski/Documents/GitHub/agents-stuff/research_notes/Chart design guidelines and exemplars/experiments/agent_charts/no_skill/out/t09.png"
+  }
+ ]
+}
